@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>viewModel</key>
+  <dict>
+    <key>groups</key>
+    <array>
+      <dict>
+        <key>sortID</key>
+        <dict>
+          <key>id</key>
+          <string>com.apple.wallpaper.your-photos</string>
+        </dict>
+        <key>items</key>
+        <array>
+          <dict/>
+          <dict>
+            <key>choice</key>
+            <dict>
+              <key>id</key>
+              <dict>
+                <key>descriptor</key>
+                <dict>
+                  <key>provider</key>
+                  <string>com.apple.wallpaper.extension.photos</string>
+                  <key>configuration</key>
+                  <data>
+                  YnBsaXN0MDDSAQID
+                  BFppZGVudGlmaWVy
+                  VHR5cGVfECQxMTEx
+                  MTExMS0xMTExLTEx
+                  MTEtMTExMS0xMTEx
+                  MTExMTExMTFVYXNz
+                  ZXQIDRgdRAAAAAAA
+                  AAEBAAAAAAAAAAUA
+                  AAAAAAAAAAAAAAAA
+                  AABK
+                  </data>
+                </dict>
+              </dict>
+            </dict>
+            <key>thumbnail</key>
+            <dict>
+              <key>image</key>
+              <dict>
+                <key>url</key>
+                <dict>
+                  <key>relative</key>
+                  <string>file://__PREVIEW__</string>
+                </dict>
+              </dict>
+            </dict>
+          </dict>
+        </array>
+      </dict>
+    </array>
+  </dict>
+</dict>
+</plist>

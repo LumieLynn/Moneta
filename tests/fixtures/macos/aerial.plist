@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>AllSpacesAndDisplays</key>
+  <dict>
+    <key>Linked</key>
+    <dict>
+      <key>Content</key>
+      <dict>
+        <key>Shuffle</key>
+        <string>$null</string>
+        <key>Choices</key>
+        <array>
+          <dict>
+            <key>Provider</key>
+            <string>com.apple.wallpaper.choice.aerials</string>
+            <key>Files</key>
+            <array/>
+            <key>Configuration</key>
+            <data>
+            YnBsaXN0MDDRAQJXYXNzZXRJRF8Q
+            JDExMTExMTExLTExMTEtMTExMS0x
+            MTExLTExMTExMTExMTExMQgLEwAA
+            AAAAAAEBAAAAAAAAAAMAAAAAAAAA
+            AAAAAAAAAAA6
+            </data>
+          </dict>
+        </array>
+      </dict>
+    </dict>
+  </dict>
+</dict>
+</plist>
